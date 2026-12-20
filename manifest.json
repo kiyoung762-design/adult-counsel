@@ -1,0 +1,42 @@
+{
+  "name": "어른의 상담실 - 전문의 성건강·중년 활력·부부 소통·연애 심리",
+  "short_name": "어른의 상담실",
+  "description": "전문의 성건강부터 중년 활력·호르몬, 부부 소통·권태기, 연애 심리·고민까지. 한 화면에 한 편씩, 원본 영상은 유튜브에서 그대로 재생됩니다.",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#160e14",
+  "theme_color": "#160e14",
+  "categories": [
+    "health",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
